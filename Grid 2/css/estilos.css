@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#ff5e00;
+    color: aliceblue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    margin: 0;
+    line-height: 1.5;
+}
+
+a{
+    color: aliceblue;
+    text-decoration: none;
+    background-color: #000000;
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 0 8px rgba(0,0,0,0.25);
+}
+
+.encabezado{
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.Qffs5CuBnM0zKnaYe5_GEQHaEW?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-color: rgb(6, 62, 124);
+    text-align: center;
+    border-radius: 20px;
+    padding: 30px 20px;
+    margin: 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.etiqueta,
+.subtitulo,
+.categoria{
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.encabezado h1{
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.encabezado p{
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+    background-color: rgba(0,0,0,0.35);
+    border-radius: 12px;
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    text-align: center;
+    margin: 30px;
+    padding: 10px;
+    background: linear-gradient(#00d9ff6b);
+    border-radius: 50px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+.menu a{
+    margin: 0 10px;
+}
+
+main{
+    width: min(1100px, calc(100% - 40px));
+    margin: 40px auto;
+}
+
+.intro{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro h2{
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin: 10px 0;
+}
+
+.servicios{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.tarjeta{
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgb(131, 110, 127);
+    transition: 0.3s;
+}
+
+.tarjeta:hover{
+    transform: scale(1.02);
+    background-color: #f4f8ff;
+}
+
+.icono{
+    font-size: 55px;
+    margin: 15px auto;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.tarjeta:hover .icono{
+    transform: scale(1.2);
+    color: rgb(78, 206, 39);
+}
+
+.contenido h3{
+    margin: 10px 0;
+}
+
+.contenido img{
+    display: block;
+    margin: 18px auto;
+    width: 90%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.25);
+}
+
+.contenido p:last-child{
+    padding: 10px;
+    background-color: #eef4ff;
+    border-radius: 12px;
+}
+
+footer{
+    text-align: center;
+    margin: 60px;
+    padding: 20px;
+    background: linear-gradient(#013966, #000000);
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(189, 134, 134, 0.6);
+}
+
+footer p{
+    margin: 8px 0;
+}
+
+footer a{
+    display: inline-block;
+    margin-top: 10px;
+}
